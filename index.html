@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ShopEase - E-commerce</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">ShopEase</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#products">Products</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          <li class="nav-item">
+           <a class="nav-link position-relative" href="#">
+  🛒 Cart
+</a>
+
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  
+  <section id="home" class="hero text-center text-white d-flex align-items-center">
+    <div class="container">
+      <h1 class="display-4 fw-bold">Welcome to ShopEase</h1>
+      <p class="lead">Discover top deals on electronics and accessories</p>
+      <a href="#products" class="btn btn-primary btn-lg mt-3">Shop Now</a>
+    </div>
+  </section>
+
+  
+  <section id="products" class="py-5 bg-light">
+    <div class="container text-center">
+      <h2 class="mb-4">Featured Products</h2>
+      <div class="row g-4">
+        <div class="col-md-3">
+          <div class="card product-card">
+            <img src="images/img2.jpg" class="card-img-top" alt="Smartphone">
+            <div class="card-body">
+              <h5 class="card-title">Smartphone X10</h5>
+              <p class="card-text">₹25,999</p>
+              <button class="btn btn-success add-to-cart">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-3">
+          <div class="card product-card">
+            <img src="images/img5.jpg" class="card-img-top" alt="Headphones">
+            <div class="card-body">
+              <h5 class="card-title">Wireless Headphones</h5>
+              <p class="card-text">₹2,499</p>
+              <button class="btn btn-success add-to-cart">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-3">
+          <div class="card product-card">
+            <img src="images/img1.jpg" class="card-img-top" alt="Laptop">
+            <div class="card-body">
+              <h5 class="card-title">Laptop Pro 15</h5>
+              <p class="card-text">₹65,999</p>
+              <button class="btn btn-success add-to-cart">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-3">
+          <div class="card product-card">
+            <img src="images/img4.jpg" class="card-img-top" alt="Smartwatch">
+            <div class="card-body">
+              <h5 class="card-title">Smartwatch Z1</h5>
+              <p class="card-text">₹5,499</p>
+              <button class="btn btn-success add-to-cart">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  <section id="contact" class="py-5">
+    <div class="container text-center">
+      <h2 class="mb-4">Contact Us</h2>
+      <form id="contactForm" class="mx-auto" style="max-width: 500px;">
+        <div class="mb-3">
+          <input type="text" class="form-control" placeholder="Your Name" id="name" required>
+        </div>
+        <div class="mb-3">
+          <input type="email" class="form-control" placeholder="Your Email" id="email" required>
+        </div>
+        <div class="mb-3">
+          <textarea class="form-control" rows="4" placeholder="Your Message" id="message" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary w-100">Send Message</button>
+      </form>
+      <p id="responseMsg" class="mt-3"></p>
+    </div>
+  </section>
+
+  
+  <footer class="bg-dark text-white text-center py-3">
+    <p class="mb-0">&copy; 2025 ShopEase | All Rights Reserved</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
